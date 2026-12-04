@@ -1,5 +1,10 @@
 app_store: https://apps.apple.com/app/id6772523674
 support_email: support@phrabbit.app
+# Official social accounts. The landing footer links each one, and the
+# JSON-LD publisher lists them as sameAs. Brand names are not translated.
+social:
+  - name: X
+    url: https://x.com/phrabbitapp
 operating_system: iOS 18.0+, iPadOS 18.0+
 social_image: /assets/landing/og-image.png
 locales:

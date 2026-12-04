@@ -91,6 +91,7 @@
         <a href="{{ '/guide/' | relative_url }}">{{ copy.all_guides }}</a>
         <a href="{{ '/privacy-policy.html' | relative_url }}">{{ copy.privacy_label }}</a>
         <a href="mailto:{{ support_email | escape }}">{{ copy.support_label }}</a>
+        {% for account in meta.social %}<a href="{{ account.url | escape }}" rel="me">{{ account.name }}</a>{% endfor %}
       </nav>
     </div>
     {% if section == 'home' %}

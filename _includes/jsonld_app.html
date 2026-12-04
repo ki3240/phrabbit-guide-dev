@@ -22,7 +22,8 @@
     "name": "Phrabbit",
     "url": {{ '/' | absolute_url | jsonify }},
     "logo": {{ '/assets/landing/icon-512.png' | absolute_url | jsonify }},
-    "email": {{ support_email | jsonify }}
+    "email": {{ support_email | jsonify }},
+    "sameAs": {{ meta.social | map: 'url' | jsonify }}
   }
 }
 </script>
