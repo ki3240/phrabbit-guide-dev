@@ -1,7 +1,9 @@
 # Maintaining versioned manuals
 
-- Root locale pages and `/versions/4.2.0/<locale>.html` include the same source
-  from `_includes/manuals/4.2.0/`. Edit that source once for the current guide.
+- Root locale pages and `/versions/4.3.0/<locale>.html` include the same source
+  from `_includes/manuals/4.3.0/`. Edit that source once for the current guide.
+- `_includes/manuals/4.2.0/` and `versions/4.2.0/` preserve the 4.2.0 manual
+  and its screenshots.
 - `_includes/manuals/4.1.0/` and `versions/4.1.0/` are the released 4.1.0 manual
   (published `e63d51f`); leave them unchanged.
 - `versions/4.0.0/` preserves the five released locale sources and their 46
@@ -12,7 +14,7 @@
 - Dev shows the final publication display: the current guide is labeled
   “Published” and older guides “Previous version”. There is no preview status
   or preview notice; publication timing is controlled by which remote is used.
-- 4.2.0 has eight languages: the original five plus `es` (Latin America),
+- 4.2.0 and later have eight languages: the original five plus `es` (Latin America),
   `vi` and `pt-BR` (added 2026-11-12, `79df2f7`). A version entry in
   `_data/guide_versions.yml` lists its `languages`; an entry without the key
   means the original five. The language menu shows only the version's
@@ -20,14 +22,14 @@
   the page's language. The new pages name buttons by the app's own strings
   for that locale (`Localizable.xcstrings`) and reuse the shared English
   screenshots, saying so in the note at the top.
-- 4.2.0 is published: `origin/main` and `dev/main` both serve it (released
-  2026-11-12, `51bc624`). Prepare the next version on `dev/main` only and push
-  origin only after that app version is approved; existing Support URLs stay
-  unchanged and versioned URLs remain available.
+- The public 4.2.0 guide was released on 2026-11-12 (`51bc624`). Preview the
+  matching guide on `dev/main` and publish it to `origin/main` after the app
+  version is released and publication is authorized. Existing Support URLs
+  point to the current guide, and versioned URLs remain available.
 - For the next guide version, add its include sources, wrapper pages and
   version-local images, point root wrappers at it, and add its version entry.
   Retain the previous version's source and assets. Bug-fix-only releases with
   unchanged usage do not require a separate manual.
-- Verify all five languages on root and versioned URLs, version/language links,
+- Verify every supported language on root and versioned URLs, version/language links,
   images, section anchors, search, mobile contents, light and dark appearance.
   The existing `privacy-policy.html` remains the current policy for all versions.

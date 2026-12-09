@@ -1,6 +1,8 @@
 # Dev uses the final publication display; production changes only when deployed.
-current: "4.2.0"
+current: "4.3.0"
 versions:
+  - number: "4.3.0"
+    languages: [en, ko, ja, zh-Hans, zh-Hant, es, vi, pt-BR]
   - number: "4.2.0"
     languages: [en, ko, ja, zh-Hans, zh-Hant, es, vi, pt-BR]
   - number: "4.1.0"
