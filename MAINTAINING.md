@@ -22,7 +22,9 @@
   the page's language. The new pages name buttons by the app's own strings
   for that locale (`Localizable.xcstrings`) and reuse the shared English
   screenshots, saying so in the note at the top.
-- The public 4.2.0 guide was released on 2026-11-12 (`51bc624`). Preview the
+- The public 4.3.0 guide was released on 2026-12-10 (`ab174fc`, with the X
+  footer link `411d3fb`), the day Phrabbit 4.3.0 went on sale; 4.2.0 was
+  released on 2026-11-12 (`51bc624`). Preview the
   matching guide on `dev/main` and publish it to `origin/main` after the app
   version is released and publication is authorized. Existing Support URLs
   point to the current guide, and versioned URLs remain available.
