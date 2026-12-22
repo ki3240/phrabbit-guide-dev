@@ -1,9 +1,9 @@
 # Maintaining versioned manuals
 
-- Root locale pages and `/versions/4.3.0/<locale>.html` include the same source
-  from `_includes/manuals/4.3.0/`. Edit that source once for the current guide.
-- `_includes/manuals/4.2.0/` and `versions/4.2.0/` preserve the 4.2.0 manual
-  and its screenshots.
+- Root locale pages and `/versions/4.4.0/<locale>.html` include the same source
+  from `_includes/manuals/4.4.0/`. Edit that source once for the current guide.
+- `_includes/manuals/4.3.0/` with `versions/4.3.0/`, and the same pair for 4.2.0,
+  preserve those manuals and their screenshots.
 - `_includes/manuals/4.1.0/` and `versions/4.1.0/` are the released 4.1.0 manual
   (published `e63d51f`); leave them unchanged.
 - `versions/4.0.0/` preserves the five released locale sources and their 46
@@ -22,6 +22,9 @@
   the page's language. The new pages name buttons by the app's own strings
   for that locale (`Localizable.xcstrings`) and reuse the shared English
   screenshots, saying so in the note at the top.
+- The 4.4.0 guide (whole-file repeat on audio, section 4-4) is prepared for
+  `dev/main`. Publish it to `origin/main` once Phrabbit 4.4.0 is on sale and
+  publication is authorized. Phrabbit 4.3.1 had no guide of its own.
 - The public 4.3.0 guide was released on 2026-12-10 (`ab174fc`, with the X
   footer link `411d3fb`), the day Phrabbit 4.3.0 went on sale; 4.2.0 was
   released on 2026-11-12 (`51bc624`). Preview the
